@@ -1,0 +1,146 @@
+@font-face {
+  font-family: 'Comfortaa-Light';
+  src: url('fontes/Comfortaa-Light.ttf') format('truetype');
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+.bodyf{
+    background-color: #eeeeee;
+}
+header {
+    background-color: #383838;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px; 
+}
+
+.logo {
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.mottin-logo {
+    width: 200px;
+    height: auto;
+}
+
+.tagline {
+    font-size: 1.5em;
+    font-weight: 400;
+    margin: 0;
+    color: #ffffff;
+     font-family: 'Comfortaa-Light', sans-serif;
+}
+.container {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-card {
+    background-color: white;
+    border: 2px solid #00aaff;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+    padding: 30px;
+}
+
+.user-info {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.user-icon-container {
+    margin-right: 30px;
+}
+
+.user-icon {
+    font-size: 70px; 
+    color: #999;
+    border: 1px solid #ccc; 
+    border-radius: 50%;
+    padding: 10px;
+    background-color: #f7f7f7;
+}
+
+.user-details {
+    display: flex;
+    width: 100%;
+    gap: 20px; 
+}
+
+.detail-group {
+    flex: 1; 
+    min-width: 0;
+}
+
+.detail-group label {
+    display: block;
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.detail-group input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 5px 0;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    background-color: transparent;
+    outline: none; 
+}
+
+.favorites {
+    margin-top: 20px;
+}
+
+.favorites-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.favorites-icon {
+    font-size: 1.5em;
+    color: #ffcc00; 
+    margin-right: 10px;
+}
+
+.favorites h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .user-details {
+        flex-direction: column;
+    }
+
+    .user-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .user-icon-container {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+}
+.favorits{
+    display: flex;
+}

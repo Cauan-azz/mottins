@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="login.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script defer src="login.js"></script>
+  <title>Login</title>
+</head>
+
+<body>
+  <div class="card">
+    <img src="img/tesztelogo-removebg-preview 1.png" alt="Mottin Logo" class="logo-login">
+
+    <h2>Login</h2>
+
+    <form id="formCadastro">
+      <input id="email" type="text" placeholder="e-mail">
+      <input id="senha" type="password" placeholder="Senha">
+
+      <button id="btnCriarConta" type="submit">Entrar</button>
+      <p class="mensagem" id="mensagem"></p>
+    </form>
+
+    <div class="login-link">
+      Não possui uma conta? <a href="signup.html">Crie uma</a>
+    </div>
+  </div>  
+</body>
+</html>

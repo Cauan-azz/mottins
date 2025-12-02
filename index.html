@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="img/tesztelogo-removebg-preview 1.png"
+      type="image/png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="script.js" defer></script>
+    <script src="home.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>Mottin</title>
+  </head>
+
+  <body>
+    <header class="top-header">
+      <img
+        src="img/tesztelogo-removebg-preview 1.png"
+        alt="Logo Mottin"
+        class="logo"
+      />
+
+      <div class="header-content">
+        <h1>Nossa família atende a sua!</h1>
+
+        <div class="search-bar">
+          <input id="campoBusca" type="text" placeholder="Buscar produtos..." />
+          <button id="btnBuscar" type="button" class="search-button">
+            <img src="img/Ícone de lupa minimalista.png" alt="Buscar" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="product-sections">
+      <a href="produtos_de_casa.html" class="section">
+        <div class="icon-circle">
+          <img src="img/Ícone minimalista de casa.png" alt="Início" />
+        </div>
+      </a>
+
+      <a href="produtos_iluminação.html" class="section">
+        <div class="icon-circle">
+          <img src="img/Ícone minimalista da lâmpada.png" alt="Iluminação" />
+        </div>
+      </a>
+
+      <a href="eletrica.html" class="section">
+        <div class="icon-circle">
+          <img src="img/Ícone de Plugue Elétrico 2D.png" alt="Hidráulica" />
+        </div>
+      </a>
+
+      <a href="hidraulica.html" class="section">
+        <div class="icon-circle">
+          <img src="img/Ícone Minimalista de Torneira.png" alt="Elétrica" />
+        </div>
+      </a>
+
+      <a href="outros.html" class="section">
+        <div class="icon-circle">
+          <img
+            src="img/4640201-linha-icone-concreto-prego-isolado-no-fundo-branco-vetor-removebg-preview.png"
+            alt="Outros"
+          />
+        </div>
+      </a>
+    </nav>
+
+    <div class="carrousel_wrapper">
+      <div class="carrossel-blur-bg"></div>
+      <div class="carousel-container">
+        <button class="nav prev">&#10094;</button>
+        <div class="carousel">
+          <div class="slide"><img src="img/PROPA3.jpg" alt="Slide 1" /></div>
+          <div class="slide">
+            <img src="img/img destaque.png" alt="Slide 2" />
+          </div>
+          <div class="slide">
+            <img src="img/img propaganda.png" alt="Slide 3" />
+          </div>
+          <div class="slide">
+            <img src="img/img chuveiro.png" alt="Slide 4" />
+          </div>
+        </div>
+        <button class="nav next">&#10095;</button>
+      </div>
+    </div>
+
+    <section class="mais-vendidos">
+      <h2>Mais Vendidos</h2>
+      <div class="produtos">
+        <div class="produto-horizontal">
+          <img
+            src="img/torneira zagonel.png"
+            alt="Zagonel Torneira"
+            class="img-produto-horizontal"
+          />
+          <div class="info-produto">
+            <h2>Zagonel Torneira Eletrônica Prima Touch</h2>
+            <p class="descricao">Preta Parede ou Bancada</p>
+            <p class="preco">R$286,99</p>
+            <div class="product_info">
+              <a
+                href="https://wa.me/554599940340?text=Olá,+tenho+interesse+no+produto:+Zagonel+Torneira+Eletrônica+Prima+Touch+-+Preta+Parede+ou+Bancada+(R$286,99)."
+                class="link-vendedor"
+                target="_blank"
+              >
+                Consultar com vendedor
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="produto-horizontal">
+          <img
+            src="img/lustre.png"
+            alt="Lustre Luminaria"
+            class="img-produto-horizontal"
+          />
+          <div class="info-produto">
+            <h2>Lustre Luminaria Pendente</h2>
+            <p class="descricao">Diamante Aramado Cobre</p>
+            <p class="preco">R$25,99</p>
+            <div>
+              <a
+                href="https://wa.me/554599940340?text=Olá,+tenho+interesse+no+produto:+Lustre+Luminaria+Pendente+-+Diamante+Aramado+Cobre+(R$25,99)."
+                class="link-vendedor"
+                target="_blank"
+              >
+                Consultar com vendedor
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="produto-horizontal">
+          <img
+            src="img/chuveiro.png"
+            alt="Chuveiro"
+            class="img-produto-horizontal"
+          />
+          <div class="info-produto">
+            <h2>Lorenzetti Acqua Ultra</h2>
+            <p class="descricao">Duo preto rose gold 6,8kW</p>
+            <p class="preco">R$722,99</p>
+            <div>
+              <a
+                href="https://wa.me/554599940340?text=Olá,+tenho+interesse+no+produto:+Lorenzetti+Acqua+Ultra+-+Duo+preto+rose+gold+6,8kW+(R$722,99)."
+                class="link-vendedor"
+                target="_blank"
+              >
+                Consultar com vendedor
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== -->
+    <!--   SEÇÃO DE PRODUTOS DO BANCO   -->
+    <!-- =============================== -->
+    <section class="mais-vendidos">
+      <h2>Produtos</h2>
+
+      <div class="produtos" id="lista-produtos"></div>
+
+      <h2>Favoritos</h2>
+      <div class="produtos" id="lista-favoritos"></div>
+    </section>
+
+    <footer class="footer" role="contentinfo">
+      <div class="back-to-top">
+        <a href="#top" aria-label="Voltar ao início da página">
+          Voltar ao início
+        </a>
+      </div>
+
+      <nav class="footer-links">
+        <div class="footer-section">
+          <h3 class="footer-section-title">Redes Sociais</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="https://www.instagram.com/mottinmateriaiseletricos/">
+                <img
+                  src="img/instagram.png"
+                  style="width: 20px; height: 20px"
+                />
+                Instagram</a
+              >
+            </li>
+            <li>
+              <a href="https://www.facebook.com/share/1AhbNxvZUv/">
+                <img src="img/facebook.png" style="width: 20px; height: 20px" />
+                Facebook</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://l.instagram.com/?u=http%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5545999940340"
+              >
+                <img src="img/whatsapp.png" style="width: 20px; height: 20px" />
+                WhatsApp</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-section-title">Serviços</h3>
+          <ul class="footer-list">
+            <li><a href="nosso_pj.html">Nossos Projetos</a></li>
+            <li><a href="#">Comunidade</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-section-title">Empresa</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="https://maps.app.goo.gl/4CpSciUosyt9Ez4o8">
+                <img
+                  src="img/placeholder.png"
+                  style="width: 20px; height: 20px"
+                />
+                Nossa Loja Física</a
+              >
+            </li>
+            <li><a href="sobre nós.html">Sobre Nós</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="footer-bottom">
+        <div class="logo">
+          <img src="img/tesztelogo-removebg-preview 1.png" loading="lazy" />
+        </div>
+        <nav class="bottom-links">
+          <a href="#">Termos de Uso</a>
+          <a href="#">Cookies</a>
+          <a href="#">Ajuda</a>
+          <a href="#">Políticas de Privacidade</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
